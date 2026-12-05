@@ -245,3 +245,33 @@ License evidence: Named creator identifies the file as their own work and grants
 
 Changes: Excerpt 0:05.0 to 0:10.2, sound removed, exported as 1080p H.264. Additional edit: supplied clip excerpt(s) 1.0–4.0s, silent video-only encode, 30 fps, concatenated into homepage montage. No watermark removal.
 License evidence: The creator’s original YouTube page displays Creative Commons Attribution reuse. The Commons file record supplies the version. Commons still lists its formal review as pending. Verified for this silent excerpt only. Full source audio and any added soundtrack are outside this finding. The creator’s watermark is retained.
+
+## Application screenshots and demonstration video
+
+The screenshots in `docs/screenshots/`, the demonstration video in
+`docs/demo/CarQuote-Demo-Final.mp4`, and the compressed demonstration
+embedded in the README are recordings of the CarQuote India application
+running locally.
+
+These materials reproduce vehicle photographs and cinematic footage
+credited in the preceding sections. The original creators, source links,
+copyright notices, and applicable Creative Commons licenses remain
+attributed through this register.
+
+Additional modifications include on-screen resizing, display cropping,
+interface overlays, screenshot capture, video trimming, playback-speed
+adjustments, audio removal, and compression.
+
+For adaptations of CC BY-SA 4.0 material, the applicable adapted material
+is distributed under CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+All other third-party media retain their applicable license conditions.
+These media licenses do not extend to the application source code.
+
+Customer accounts, dealership records, quotations, prices, and transactions
+shown in the demonstration are fictional and intended for educational
+and portfolio purposes.
+
+CarQuote India is an independent student portfolio project and is not
+affiliated with or endorsed by any featured automotive manufacturer.
