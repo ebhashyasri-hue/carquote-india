@@ -1,0 +1,15 @@
+{
+  "name": "carquote-india",
+  "version": "4.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.mjs",
+    "dev": "node --watch --disable-warning=ExperimentalWarning src/server.mjs",
+    "build": "node --check src/server.mjs && node --check src/db.mjs && node --check src/integrations.mjs && node --check src/pdf.mjs && node --check public/app.js",
+    "test": "node --test --disable-warning=ExperimentalWarning tests/*.test.mjs"
+  }
+}
