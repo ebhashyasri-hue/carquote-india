@@ -26,9 +26,9 @@ Guest users can explore and compare freely. Saving activity or initiating a tran
 
 ## Project Demonstration
 
-[![Watch CarQuote India Demo](docs/screenshots/homepage.jpg)](docs/demo/CarQuote-Demo-Final.mp4)
+https://github.com/user-attachments/assets/07e716ab-d0dd-44ec-a1d1-d77c578327c9
 
-**[Watch the full application demonstration (2 min 24 sec)](docs/demo/CarQuote-Demo-Final.mp4)**
+**[Download the high-quality demonstration (2 min 24 sec)](docs/demo/CarQuote-Demo-Final.mp4)**
 
 The demonstration covers vehicle discovery, car comparison, dealership quotation requests, dealer responses, price negotiation, counteroffers, PDF quotation generation, and test-drive booking.
 
