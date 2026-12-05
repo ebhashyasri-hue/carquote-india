@@ -24,6 +24,43 @@ The platform models two distinct roles: customers and dealerships. The public ex
 
 Guest users can explore and compare freely. Saving activity or initiating a transaction requires customer authentication. A dedicated sign-in route preserves the intended action; transactional submissions still require confirmation. Customer and dealer permissions are enforced independently by the server. Dealership registration is direct, with validated account details and unique email addresses; it does not establish manufacturer authorization. Model-specific dealership links preserve variant, colour and transmission. Appointment selection is scoped to the model and date; the general dealership directory retains full inventory. Test drives are reserved at model level and can retain trim and colour preferences.
 
+## Application Showcase
+
+### Homepage
+
+![CarQuote Homepage](docs/screenshots/homepage.jpg)
+
+### Vehicle Discovery and Comparison
+
+| Vehicle Catalogue | Vehicle Details |
+| --- | --- |
+| ![Vehicle Catalogue](docs/screenshots/catalogue.webp) | ![Vehicle Details](docs/screenshots/vehicle-details.webp) |
+
+![Four-Car Comparison](docs/screenshots/comparison.webp)
+
+### Customer and Dealer Portals
+
+| Customer Dashboard | Dealer Dashboard |
+| --- | --- |
+| ![Customer Dashboard](docs/screenshots/customer-dashboard.webp) | ![Dealer Dashboard](docs/screenshots/dealer-dashboard.webp) |
+
+### Dealership Quotations
+
+![Itemized Quotation](docs/screenshots/quotation.webp)
+
+### Negotiation and Counteroffers
+
+![Negotiation Interface](docs/screenshots/negotiation.webp)
+
+### Test-Drive Scheduling
+
+![Test Drive Booking](docs/screenshots/test-drive.webp)
+
+All screenshots demonstrate the application running locally with fictional customer accounts, dealership records, and prices.
+
+Third-party media retain their applicable licenses. See [Media Credits](MEDIA_CREDITS.md) for creator attribution, source links, licensing terms, and modifications.
+
+
 ## Technology stack
 
 | Layer | Technology |
