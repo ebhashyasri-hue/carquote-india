@@ -24,6 +24,17 @@ The platform models two distinct roles: customers and dealerships. The public ex
 
 Guest users can explore and compare freely. Saving activity or initiating a transaction requires customer authentication. A dedicated sign-in route preserves the intended action; transactional submissions still require confirmation. Customer and dealer permissions are enforced independently by the server. Dealership registration is direct, with validated account details and unique email addresses; it does not establish manufacturer authorization. Model-specific dealership links preserve variant, colour and transmission. Appointment selection is scoped to the model and date; the general dealership directory retains full inventory. Test drives are reserved at model level and can retain trim and colour preferences.
 
+## Project Demonstration
+
+[![Watch CarQuote India Demo](docs/screenshots/homepage.jpg)](docs/demo/CarQuote-Demo-Final.mp4)
+
+**[Watch the full application demonstration (2 min 24 sec)](docs/demo/CarQuote-Demo-Final.mp4)**
+
+The demonstration covers vehicle discovery, car comparison, dealership quotation requests, dealer responses, price negotiation, counteroffers, PDF quotation generation, and test-drive booking.
+
+All transactions, customer accounts, dealership records, and prices shown are fictional demonstration data. Third-party media attribution is documented in [MEDIA_CREDITS.md](MEDIA_CREDITS.md).
+
+
 ## Application Showcase
 
 ### Homepage
