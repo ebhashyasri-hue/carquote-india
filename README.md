@@ -185,16 +185,26 @@ carquote/
 └── package.json
 ```
 
-## Learning outcomes
+## What I Learned
 
-The project brings together practical full-stack engineering concepts:
+CarQuote India started with a real-world problem and became an opportunity to explore full-stack development through hands-on, project-based learning.
 
-- Designing REST endpoints around a multi-role business workflow and connecting them to browser views.
-- Modeling one-to-many and many-to-many relational data, using foreign keys, indexes and transactions.
-- Implementing password hashing, session persistence, role-based authorization and secure provider configuration.
-- Handling concurrent bookings, itemised price calculations, versioned quotations and immutable acceptance snapshots.
-- Managing local media, responsive layouts, accessibility and cinematic playback.
-- Testing application behavior at API and view levels, debugging regressions, and automating verification through GitHub Actions.
+Throughout this project, I gained practical exposure to:
+
+- **Full-Stack Architecture:** Understanding how the frontend, backend, database, and APIs work together to create a functional application.
+- **REST APIs:** Learning about endpoints, HTTP methods, request-response cycles, and communication between different application components.
+- **Database Management:** Understanding relational databases, data persistence, table relationships, and database migrations.
+- **Authentication and Security:** Exploring password hashing, session management, role-based access control, and secure handling of credentials.
+- **UI/UX Design:** Translating user requirements into intuitive interfaces while maintaining visual consistency and usability.
+- **Business Logic and Workflows:** Designing customer and dealer interactions, quotation management, price negotiations, and test-drive booking systems.
+- **Testing and Debugging:** Identifying bugs, testing end-to-end workflows, validating edge cases, and understanding the importance of regression testing.
+- **Version Control and CI/CD:** Learning Git, GitHub, repository management, automated testing pipelines, and continuous integration.
+- **Media Licensing and Copyright:** Understanding Creative Commons licenses, attribution requirements, and responsible use of third-party digital assets.
+
+Beyond the technical concepts, this project taught me the importance of breaking complex problems into manageable components, thinking from a user's perspective, and making informed decisions throughout the software development lifecycle.
+
+Most importantly, it showed me that building software is not just about writing code — it is about understanding problems, designing solutions, and bringing different technologies together to create something meaningful.
+
 
 ## Roadmap
 
